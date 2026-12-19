@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Київ 2027: Інфраструктурна трансформація</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<aside id="side">
+  <h1>Київ 2027</h1>
+  <p class="sub">Інфраструктурна трансформація міста та агломерації</p>
+  <div class="total"><b id="uah">0</b> <span>млрд грн</span> <i id="usd"></i></div>
+  <div class="bar"><div id="fill"></div></div>
+  <p class="note" id="share"></p>
+  <input id="q" type="search" placeholder="Назва, шифр КМДА-…, станція, вулиця">
+  <div class="seg" id="phase">
+    <button data-p="0" class="on">Усі</button><button data-p="1">Черга 1 · до 31.12.2027</button><button data-p="2">Черга 2 · 2027–2030</button>
+  </div>
+  <div id="layers"></div>
+</aside>
+<div id="map"></div>
+<section id="drawer" hidden></section>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/app.js"></script>
+</body></html>
