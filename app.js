@@ -57,4 +57,4 @@ layers.addEventListener("change",e=>{const s=+e.target.dataset.s; e.target.check
 phase.addEventListener("click",e=>{if(!e.target.dataset.p)return; st.phase=+e.target.dataset.p;
   [...phase.children].forEach(b=>b.classList.toggle("on",b==e.target)); refresh()});
 q.addEventListener("input",()=>{st.q=q.value.trim().toLowerCase(); renderMap()});
-Promise.all(["routes","points"].map(n=>fetch(`data/${n}.geojson`).then(r=>r.json()))).then(([a,b])=>{feats=[...a.features,...b.features];refresh()});
+Promise.all(["routes","points"].map(n=>fetch(`${n}.geojson`).then(r=>r.json()))).then(([a,b])=>{feats=[...a.features,...b.features];refresh()});

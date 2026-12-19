@@ -4,7 +4,7 @@
   python scripts/build_geodata.py --online   # Overpass -> граф networkx -> найкоротший шлях по реальних ways
 Для кожного маршруту при помилці онлайн-режиму автоматично береться фолбек."""
 import json, sys, time, math, pathlib
-OUT = pathlib.Path(__file__).resolve().parent.parent / "data"
+OUT = pathlib.Path(__file__).resolve().parent
 MIRRORS = ["https://overpass-api.de/api/interpreter",
            "https://overpass.kumi.systems/api/interpreter",
            "https://overpass.private.coffee/api/interpreter"]
